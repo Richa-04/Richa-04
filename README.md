@@ -182,7 +182,7 @@ I enjoy turning ideas into practical, user-friendly solutions. Currently, I'm ex
 
 ## 📜 Certifications
 
-- **AWS Certified Developer Associate** | 2025
+- **AWS Certified Developer Associate** | 2026
   - [View Certificate](YOUR_AWS_CREDENTIAL_URL)
     
 - **Prompt Engineering Specialization, Coursera** | 2025
