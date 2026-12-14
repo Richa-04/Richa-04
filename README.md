@@ -58,7 +58,7 @@ I am an MSIS student at Northeastern, on my path towards becoming a software
 - 🗄️ Time-Series Storage: TimescaleDB schema with hypertables, continuous aggregates and retention policies, using idempotent keys so replays and restarts write zero duplicates
 - 📊 Live Dashboards as Code: 3 Grafana views (live, history, trust and health) with fail-safe states, so unverified data never shows as healthy
 - 🔍 Zero Silent Data Loss: 0 unexplained events out of 292,400 in a 30-minute run, verified by reconciling every event against the source's record
-- ⚡ Low Latency: 0.31 s p95 from device to database, with corrupt data detected in ~2 s and processor crashes in ~5 s
+- ⚡ Low Latency: 0.31 s p95 from device to database, with failures detected in under 5 s against a 2-minute target
 - 🚀 Query Optimization: a latest-state table that answers live-view queries ~300× faster than scanning 4.7M readings
 
 ---
@@ -102,7 +102,7 @@ I am an MSIS student at Northeastern, on my path towards becoming a software
 
 **Key Features:**
 - 🤖 AI-Powered NLP Pipeline: Automated text extraction, keyword generation, and document summarization using OpenAI GPT-3.5
-- 🔍 Semantic Search: Natural language queries with vector embeddings (1536 dimensions, 78% precision threshold)
+- 🔍 Semantic Search: Natural language queries with vector embeddings (1536 dimensions, 85% precision threshold)
 - 🔐 Enterprise Security: AES-256 encryption, JWT authentication, BCrypt password hashing via Spring Security
 - 🏗️ Microservices Architecture: Event-driven design using Kafka and Eureka service discovery across 3 independent services
 - ☁️ Cloud Architecture: AWS S3 storage with 15GB limit enforcement and MongoDB Atlas
