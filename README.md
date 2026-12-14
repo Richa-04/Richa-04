@@ -8,9 +8,11 @@
 
 🎓 **MS in Information Systems @ Northeastern University**
 
-I'm a Software Development Engineer who loves building applications that make life simpler, smarter, and more enjoyable. With 3+ years of industry experience, I've built and maintained production applications, developed cloud solutions on AWS, and collaborated with cross-functional teams to deliver reliable products.
+I'm a Software Developer who loves building applications that make life simpler, smarter, and a little more fun. My journey began with a deep curiosity about how technology can shape experiences and solve real problems. Over the years, that has grown into a desire to write software that people enjoy using.
 
-I enjoy turning ideas into practical, user-friendly solutions. Currently, I'm building AI agent systems, LLM-powered applications, and real-time data pipelines, learning how technology, data, and business come together to solve real-world problems.
+Before grad school, I worked as a Software Developer for 3+ years. I built and maintained applications, created and tested AWS solutions, wrote clean, efficient code, and collaborated with teams to deliver reliable products. This experience helped me deepen my understanding of backend development and cloud technologies, and taught me how technical decisions can impact the users and the business.
+
+I am an MSIS student at Northeastern, on my path towards becoming a software engineer. Lately, I've been working on AI agents, LLM apps, and real-time data pipelines. I'm driven by technology, data, and business, and by using them to solve real-world problems. I love taking ideas and turning them into friendly and useful solutions. I'm curious and creative, and I enjoy using those traits to engage and innovate!
 
 🌱 **When I'm not coding:** Traveling to new places, hiking, or getting lost in anime worlds!
 
