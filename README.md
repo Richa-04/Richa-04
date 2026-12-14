@@ -191,7 +191,7 @@ I enjoy turning ideas into practical, user-friendly solutions. Currently, I'm bu
 
 ## 🎓 Education
 
-### Master of Science in Information Systems
+### Master of Science in Computer Software Engineering
 **Northeastern University** | *September 2025 - Expected April 2027*
 
 **Coursework:**
