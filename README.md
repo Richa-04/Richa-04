@@ -121,20 +121,6 @@ I enjoy turning ideas into practical, user-friendly solutions. Currently, I'm bu
 
 ---
 
-### 🖼️ Image Database System
-**Tech Stack:** Python | Scikit-Learn | NumPy | OpenCV | Matplotlib
-🔗 [GitHub Repo](https://github.com/Richa-04/Image-Database-System)
-
-🚀 An advanced image classification and retrieval system using feature descriptors (Color Moments, Extended Local Binary Patterns, HOG), dimensionality reduction via SVD, and multiple indexing techniques including LSH and VA-File for efficient similarity search.
-
-**Key Features:**
-- 📊 LSH and VA-File indexing for fast similarity search across 500+ images
-- 🤖 Multiple classifiers: Decision Tree, PPR, SVM achieving 88% accuracy
-- 🔍 SVD-based dimensionality reduction for latent semantics
-- 👤 Person identification from query images using machine learning
-
----
-
 ## 🛠️ Technical Skills
 
 ### Languages
