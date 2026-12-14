@@ -22,7 +22,7 @@ I am an MSIS student at Northeastern, on my path towards becoming a software
 
 ## 💼 Work Experience
 
-### Software Developer
+### Software Engineer
 **Kody Technolab Pvt. Ltd., Ahmedabad, India** | *April 2021 – May 2024*
 **Tech Stack:** Python | Java | Django | MySQL | JavaScript | AWS EC2 | AWS S3 | REST APIs | Docker | Git | OpenCV
 
