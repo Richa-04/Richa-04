@@ -49,7 +49,7 @@ I am an MSIS student at Northeastern, on my path towards becoming a software
 ## 🚀 Featured Projects
 
 ### ⌚ Pulse - Real-Time Reliable Pipeline for Wearable Telemetry
-🤝 **Industry Partner: Meta Engineer**
+** 🤝 Industry Partner: Meta Engineer**
 **Tech Stack:** Python | Apache Kafka | Apache Flink | TimescaleDB | PostgreSQL | Grafana | Prometheus | Docker
 🔗 [GitHub Repo](https://github.com/Richa-04/Pulse)
 
@@ -65,7 +65,7 @@ I am an MSIS student at Northeastern, on my path towards becoming a software
 ---
 
 ### 🎤 NUMockBuddy - AI Interview Platform 
-🏆 **Hackathon Winner**
+** 🏆 Hackathon Winner**
 **Tech Stack:** Python | LangChain | ChromaDB | Anthropic Claude API | OpenAI Embeddings | AssemblyAI
 🔗 [GitHub Repo](https://github.com/Richa-04/NUMockBuddy)
 
