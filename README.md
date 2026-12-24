@@ -6,7 +6,7 @@
 
 ## 👩‍💻 About Me
 
-🎓 **MS in Computer Software Engineer - Information Systems @ Northeastern University**
+🎓 **MS in Computer Software Engineering - Information Systems @ Northeastern University**
 
 I'm a Software Developer who loves building applications that make life simpler, smarter, and a little more fun. My journey began with a deep curiosity about how technology can shape experiences and solve real problems. Over the years, that has grown into a desire to write software that people enjoy using.
 
